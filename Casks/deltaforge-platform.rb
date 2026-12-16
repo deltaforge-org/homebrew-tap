@@ -1,17 +1,17 @@
 cask "deltaforge-platform" do
-  version "1.7.0"
+  version "1.8.0"
 
   on_arm do
-    url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.7.0/deltaforge-1.7.0-macos-arm64.dmg"
-    sha256 "6949a89caa521be886a29e00bfc2de84408b180ef5d342706ecde13e5f050c55"
+    url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.8.0/deltaforge-1.8.0-macos-arm64.dmg"
+    sha256 "8a157c7e1429f2fd8d3bae9a7e66846858a26d0f56043ff5657b631212e390dd"
   end
   on_intel do
-    url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.7.0/deltaforge-1.7.0-macos-x64.dmg"
-    sha256 "7ddd1c68c799bca095353a9871a4daa76b7dd046103fb62ffb944c24fbf664c1"
+    url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.8.0/deltaforge-1.8.0-macos-x64.dmg"
+    sha256 "83db9504ac8f3ad65dfce573dc45ce82c246319b5f517eb78f209fdd0c0d75b0"
   end
 
   name "DeltaForge Platform"
-  desc "Delta Lake and Iceberg platform: run SQL, pipelines, Cypher graphs"
+  desc "Turn files into Delta tables for SQL, graphs and reporting"
   homepage "https://deltaforge.org"
 
   app "DeltaForge.app"

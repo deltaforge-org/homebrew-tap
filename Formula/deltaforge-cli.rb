@@ -1,28 +1,28 @@
 class DeltaforgeCli < Formula
-  desc "Query Delta Lake and Apache Iceberg in place from the terminal, no cluster"
+  desc "Automate file imports and SQL workflows on Delta Lake"
   homepage "https://deltaforge.org"
-  version "1.7.0"
+  version "1.8.0"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.7.0/deltaforge-cli-1.7.0-macos-arm64.tar.gz"
-      sha256 "116254bcb4b9768c3353fe615a9e76019bd09fc0f17729ddc9a1dc29b3feda29"
+      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.8.0/deltaforge-cli-1.8.0-macos-arm64.tar.gz"
+      sha256 "63712d6da74da10ecde7fafad4b5620e440ab900a68e19507d8562fa0e8f4370"
     end
     on_intel do
-      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.7.0/deltaforge-cli-1.7.0-macos-x64.tar.gz"
-      sha256 "e68a5a655cc91242a5c138b74ec3b726998a0cb99a87b453d9779e4484ae0e26"
+      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.8.0/deltaforge-cli-1.8.0-macos-x64.tar.gz"
+      sha256 "b246dbd84ce8a43fc24d22901a30da7e235fdc6b5e6bd830f42e56197303e394"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.7.0/deltaforge-cli-1.7.0-linux-arm64.tar.gz"
+      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.8.0/deltaforge-cli-1.8.0-linux-arm64.tar.gz"
       sha256 "0000000000000000000000000000000000000000000000000000000000000000"
     end
     on_intel do
-      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.7.0/deltaforge-cli-1.7.0-linux-x64.tar.gz"
-      sha256 "8bd823678efb64b89f432a3a62c5649688282eed20b0c278305986f818fbb11a"
+      url "https://github.com/deltaforge-org/delta-forge/releases/download/v1.8.0/deltaforge-cli-1.8.0-linux-x64.tar.gz"
+      sha256 "2fac002233b7e068c6d57ce47f180df7f76c8c87f813d1008bf4341ce384ed54"
     end
   end
 
