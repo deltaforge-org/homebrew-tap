@@ -1,23 +1,23 @@
 class DeltaforgeSubsurfaceQc < Formula
   desc "Check subsurface data for free before accepting a delivery"
   homepage "https://github.com/deltaforge-org/subsurface-qc"
-  version "1.8.0"
+  version "1.8.10"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/deltaforge-org/subsurface-qc/releases/download/v1.8.0/subsurface-qc-1.8.0-macos-arm64.tar.gz"
-      sha256 "e14678ecb2dbf548c5b95b98e904342679c2b637ff6b289417456f2911c46135"
+      url "https://github.com/deltaforge-org/subsurface-qc/releases/download/v1.8.10/subsurface-qc-1.8.10-macos-arm64.tar.gz"
+      sha256 "4196648a3d6405554357ebe93d545733fa0531865ebcec5be345ccfb8a99d8fc"
     end
     on_intel do
-      url "https://github.com/deltaforge-org/subsurface-qc/releases/download/v1.8.0/subsurface-qc-1.8.0-macos-x64.tar.gz"
-      sha256 "f94ce1c91f59b6add2eab1c8f6f3bd5fb342cc764eada2b40b9f8c1e4986ff9b"
+      url "https://github.com/deltaforge-org/subsurface-qc/releases/download/v1.8.10/subsurface-qc-1.8.10-macos-x64.tar.gz"
+      sha256 "117a3dcb808bcf3992830fec85ddd7c663d762fca2de9abc8e57292a5b8430a8"
     end
   end
   on_linux do
     on_intel do
-      url "https://github.com/deltaforge-org/subsurface-qc/releases/download/v1.8.0/subsurface-qc-1.8.0-linux-x64.tar.gz"
-      sha256 "cb1bd59c1273aaab943695cf9db180f84cfeec1c75fd7750f7497e57bb4d0f02"
+      url "https://github.com/deltaforge-org/subsurface-qc/releases/download/v1.8.10/subsurface-qc-1.8.10-linux-x64.tar.gz"
+      sha256 "89dddd0aff87c3749c9bfd0183bf14b495c23591dcbfbe75f39c094dd7ca26fd"
     end
   end
 
